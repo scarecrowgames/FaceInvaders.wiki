@@ -19,4 +19,5 @@ Programming To-Do List:
         +the face of each team member?  
     -weapon attachments  
         +different shot scripts for different types of weapons  
+            -bullet, pulse, sonic, and beam
         +shields  
